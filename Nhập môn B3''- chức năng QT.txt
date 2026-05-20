@@ -1,0 +1,1025 @@
+Nhập môn ngành QTKD
+1
+BÀI 3: Chức năng quản trịChức năng
+Lập kế
+hoạch
+Tổ chức Lãnh kiê
+đạo
+Kiểm traLập kế hoạch
+Lập kế
+hoạch là
+chức năng
+khởi đầu và
+trọng yếu
+đôí với nhà
+quản trị
+Lập kế
+hoạch là
+quá trình
+xác định
+mục tiêu và
+lựa chọn
+phương
+thức để đạt
+được các
+mục tiêu đó.
+4.1 Chức năng hoạch địnhXác định sứ mệnh
+Kế hoạch chiến lược
+Kế hoạch tác nghiệp
+Sứ mệnh là bức thông điệp thể hiện
+lý do tồn taị của tổ chức.
+Do những nhà quản trị cấp cao
+quyết định nhằm xác định những
+mục tiêu tổng thể cho tổ chức.
+Bao gồm những chi tiết cụ thể của
+hóa của kế hoạch chiến lược thành
+hoạt động thưong niên.
+Theo cấp kế
+hoạch
+Hệ thống kế hoạch của tổ chứcMức độ
+cụ thể
+t
+1 năm
+trở
+xuống
+Hạn hẹp
+trong mảng
+hoạt động
+nào đó.
+Cụ thể
+và
+chi tiết
+2,3 năm
+trở lên, có
+thể tới 10
+năm.
+Mảng hoạt
+động lớn,
+liên quan tới
+tương lai
+của tổ chức
+Cô đọng
+Và
+tổng thể.
+Chiến
+lược
+Tác
+nghiệp
+So sánh6
+Lập kế hoạch chiến lược là quá trình
+xác định làm sao đạt được những
+mục tiêu dài hạn của tổ chức với
+những nguồn lực có thể huy động
+đượcQuá trình lập kế hoạch
+Nghiên cứu
+& dự báo
+Thiết lập mục
+tiêu
+Thiết lập
+các tiền đề
+Xây dựng
+phương
+án
+Đánh giá các
+phương án
+Lựa chọn
+phương án tối
+ưuNghiên cứu và dự báo
+Nghiên cứu và dự báo
+là điểm bắt đầu của
+lập kế hoạch.
+Chúng ta phải dự
+đoán được các yếu tố
+không chắc chắn và
+đưa ra phương án đối
+phó.Các phương pháp dự báo định tính
+Lấy ý kiến của
+những người bán
+hàng, những người
+đại diện
+Lấy ý kiến của
+khách hàng
+Phương pháp
+chuyên giaPhương pháp dự báo định lượng
+Phương pháp
+ngoại suy theo
+dãy số thời gian
+Phương pháp
+phân tích tương
+quan hồi quyCÁC GIAI ĐOẠN DỰ BÁO BẰNG PHƯƠNG PHÁP NGOẠI SUY
+Ngân hàng dữ liệu về
+mức bán sản phẩm
+dịch vụ
+Bước 1: Xử lý số liệu:
+- Bổ sung số liệu
+- Xử lý tính thời vụ
+- Xử lý dao động ngẫu
+nhiên
+Bước 2: Phát hiện xu
+thế:
+-Phương pháp đồ thị
+- Phương pháp sai phân
+- Phương pháp phân tích
+số liệu
+Bước 5: Dự báo
+mức bán sản phẩm
+dịch vụ. Cập nhật
+dự báo
+Bước 4: Kiểm định
+hàm xu thế theo các
+tiêu chuẩn
+Bước 3: Xác định
+các tham số ai của
+hàm xu thế
+Xử lý lại số liệu và thay đổi hàm dự báo mức bán sản phẩm – dịch vụ
+Không phù hợp
+Phù
+hợpBổ sung một giá trị nào đó trong chuỗi bị thiếu (yi*)b. Xử lý dao động ngẫu nhiên
+Trung bình trượt không có trọng sốNăm 1989 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001
+KL HK 20 25 18 21 24 30 27 23 35 40 32 28 45
+yt(m=3) - 21 21,3 21 25 27 26,7 28,3 32,7 35,6 33,3 33,5 -• c. Loại bỏ sai số thô
+phương pháp kiểm định thống kê toán
+Yk: sai số thô
+>i yi i yi i yi
+1 6.5 8 6.521 15 6.512
+2 6.615 9 6.7 16 6.548
+3 6.532 10 6.866 17 6.402
+4 6.492 11 6.624 18 6.416
+5 6.48 12 6.533 19 6.525
+6 6.601 13 6.405 20 6.516
+7 6.58 14 6.481 21 6.503PHÁT HIỆN XU THẾ
+PHƯƠNG PHÁP ĐỒ THỊ
+• Biểu diễn các cặp số (ti, yi) lên trục tọa độ
+• Nối chúng lại với nhau thành một đường gẫy khúc liên tục
+• Đối chiếu đường gẫy khúc với các đường biểu diễn các hàm số thường gặp làm cơ
+sở xác định xu thế và dạng hàm xu thế tương ứng.
+• Việc phát hiện xu thế bằng phương pháp đồ thị có thể sẽ mắc phải rủi ro và mới
+chỉ phán đoán chuỗi thời gian này có khả năng thuân theo một hoặc một vài dạng
+hàm xu thế nào đó. Việc lựa chọn hàm tối ưu cần phải được kiểm định.CÁC DẠNG MÔ HÌNH THƯỜNG GẶP
+Hàm tuyến tính Hàm bậc hai Hàm lũy thừa
+yt = ao+a1 t Yt = ao+a1t+ a2 t2 yt = a0ta1
+Hàm mũ Hàm Tornquist Hàm Logistique
+yt = a0a1t yt=a0t/(a1 + t) yt=a0/(1 + ea1-a2t)
+yˆ t  a 0  a1t
+t
+Y
+oXÂY DỰNG HÀM XU THẾ
+PHƯƠNG PHÁP TỔNG BÌNH PHƯƠNG NHỎ NHẤT
+• Tổng bình phương độ lệch giữa giá trị hàm xu thế lý thuyết và giá trị
+thực tế của chuỗi số thời gian là nhỏ nhất.
+
+
+
+n
+i
+S yi
+1
+( yi)2 min
+yˆt  a0  a1tXÂY DỰNG HÀM XU THẾ
+PHƯƠNG PHÁP TỔNG BÌNH PHƯƠNG NHỎ NHẤTKIỂM ĐỊNH HÀM XU THẾ
+• Sai số tuyệt đối:
+• Sai số tương đối:
++ Nếu Vy>10%: hàm f(t) sẽ không sử dụng được cho dự báo
++ Nếu Vy≤10%: hàm f(t) sẽ sử dụng được cho dự báo
++ Nếu đưa ra nhiều dạng hàm khác nhau thì hàm dự báo được chọn có
+điều kiện: min (Vy1,Vy2,…) ≤ 10%
+• Kiểm định cập nhật dự báo:
+- Nếu Vytd >10%: hàm không còn sử dụng được cho dự báo.
+- Nếu Vytd ≤ 10%: thì hàm còn sử dụng được cho dự báo thời điểm kế tiếp.
+2
+( )
+1
+2
+ 
+
+
+n
+y y
+S
+n
+i
+i i
+y
+
+100%
+y
+S
+V% y
+y
+
+V
+ytđ =
+௒௜௧ ෣đ ି௒௜௧đ
+௒௜௧đ *100DỰ BÁO BẰNG HÀM XU THẾ ĐÃ KIỂM
+ĐỊNH
+• Dự báo điểm: Chọn t ứng với n+ l
+vì f(t) và f (n+ l)
+l : là khoảng dự báo về phía trước
+l max =< n / 3 tháng 1: l = 1
+n = 12 (tháng 12) tháng 2: l = 2
+(ứng với t = 11) tháng 3: l = 3
+tháng 4: l = 4
+vd: tháng 4 năm sau:
+= f (11 + 4 ) = f (15) = ao + 15 a1
+ynDB l  f(nl)Tháng Số lượng sản phẩm bán được
+1 450
+2 495
+3 518
+4 563
+5 584
+6 612
+7 650
+8 687
+9 705
+10 756
+11 815
+12 867XÂY DỰNG HÀM XU THẾ
+PHƯƠNG PHÁP TỔNG BÌNH PHƯƠNG NHỎ NHẤT
+Tháng ti yi (ti)2 yi*ti
+1 0 450 0 0 444.9 25.7
+2 1 495 1 495 480.7
+3 2 518 4 1036 ao + 2a1
+4 3 563 9 1689 ao + 3a1
+5 4 584 16 2336
+6 5 612 25 3060
+7 6 650 36 3900
+8 7 687 49 4809
+9 8 705 64 5640
+10 9 756 81 6804
+11 10 815 100 8150
+12 11
+867
+121 9537 ao + 11a1
+66 7702 506 47456
+TB 5.5 641.833 42.16667 3954.667
+yˆt  a0  a1t
+a1 = 35.6
+a0 = 445.9Tháng t yi ti.yi t² ŷi (yi -ŷi)²
+1 0 450 0 0 445.87 17.04
+2 1 495 495 1 481.50 182.22
+3 2 518 1036 4 517.13 0.76
+4 3 563 1689 9 552.76 104.86
+5 4 584 2336 16 588.39 19.27
+6 5 612 3060 25 624.02 144.45
+7 6 650 3900 36 659.65 93.08
+8 7 687 4809 49 695.28 68.52
+9 8 705 5640 64 730.91 671.16
+10 9 756 6804 81 766.54 111.01
+11 10 815 8150 100 802.17 164.72
+12 11 867 9537 121 837.79 852.94
+Tổng 66 7702 47456 506 7702.00 2430.02
+Trung bình 5.50 641.83 3954.67 42.17 641.83
+27
+Sai số tuyệt đối Sy= 15.59
+Sai số tương đối Vy= 2.43
+Sai số thời điểm
+cập nhật Vytd= 3%
+∑௡ ௜ୀଵ 𝑦𝑖 − 𝑦ො𝑖 ଶ
+𝑛 − 2
+ௌ௬
+௒ത × 100%
+𝑌௜௧ௗ − 𝑌෠𝑖𝑡𝑑
+𝑌௜௧ௗ
+Y = 445.8 + 35.6 t
+Yt1 =445.8 + 35.6 * 12
+Yt2 = 445.8 + 35.6 * 13Vị trí trên thị
+trường Đổi mới Năng suất và chất lượng
+Các nguồn tài
+nguyên vật chất
+và tài chính
+Khả năng sinh
+lời
+Thành tích và
+trách nhiệm của
+nhà quản trị
+Thành tích và
+thái độ của nhân
+viên
+Trách nhiệm xã
+hội
+Thiết lập các mục tiêuThiết lập các mục tiêuMối đe dọa từ các đối thủ
+mới
+Khả năng thương
+lượng của nhà cung
+cấp
+Mối đe dọa từ những sản
+phẩm dịch, vụ thay thế
+Khả năng thương
+lượng của khách
+hàng
+Tính khốc
+liệt cạnh
+tranh giữa
+các đối
+thủ.
+Các công cụ hoạch
+định chiến lược
+a.Mô hình “ Năm lực lượng” của
+M.porterb. Mô hình Portfolio của Nhóm tư vấn Boston
+(BCG): ma trận BCG32c. Mô hình điểm mạnh, điểm yếu, cơ hội và
+đe dọa (SWOT)1
+Quản trị tác
+nghiệp
+2
+Lập kế hoạch
+tác nghiệpNội dung
+Add Your Text
+Add Your Text
+Add Your
+Add Your TextCông cụ sử dụng373839TT Công
+việc Nội dung
+Thời gian
+thực hiện
+(ngày)
+Trình tự tiến
+hành
+1 A Làm móng nhà 5 Làm ngay
+2 B Vận chuyển cần trục về 1 Làm ngay
+3 C Lắp dựng cần trục 3 Sau B
+4 D Vận chuyển cấu kiện 4 Làm ngay
+5 E Lắp ghép khung nhà 7 Sau A, C và DTT
+CV NỘI DUNG
+Thời gian (ngày)
+1 2 3 4 5 6 7 8 9 10 11 12
+1 A Làm móng nhà
+2 B Vận chuyển cần trục về
+3 C Lắp dựng cần trục
+4 D Vận chuyển cấu kiện
+5 E Lắp ghép khung nhàTT
+CV NỘI DUNG
+Thời gian (ngày)
+1 2 3 4 5 6 7 8 9 10 11 12
+1 A Làm móng nhà
+2 B Vận chuyển cần trục về
+3 C Lắp dựng cần trục
+4 D Vận chuyển cấu kiện
+5 E Lắp ghép khung nhà
+A
+5 B
+1
+D
+4
+C
+3
+E
+7
+0
+0 0
+1
+5 5
+2
+1 2
+3
+4 5
+4
+5 5
+5
+12 12t
+js = max{ tis+tij}
+t
+im = min{ tjm - tij}- Thời gian xuất hiện sớm của các sự kiện: Thời gian xuất hiện sớm của sự kiện j là thời gian
+sớm nhất kể từ khi bắt đầu dự án đến khi đạt tới sự kiện j.= tjs = max{ tis+tij}
+Thời gian xuất hiện sớm của các sự kiện được tính từ trái sang phải, với sự kiện bắt đầu, thời
+gian xuất hiện sớm bằng 0.
+- Thời gian xuất hiện muộn của các sự kiện: Thời gian xuất hiện muộn của sự kiện i là thời
+gian chậm nhất phải đạt tới sự kiện i nếu không muốn kéo dài toàn bộ thời gian hoàn thành dự án.
+t
+im = min{ tjm - tij}
+Để xác định thời hạn muộn nhất của sự kiện i trước hết phải xác định giới hạn kết thúc của toàn
+bộ dự án và xuất phát từ đó thời gian xuất hiện muộn của các sự kiện được tính từ phải sang trái.
+Với sự kiện kết thúc ta có thời gian xuất hiện sớm bằng thời gian xuất hiện muộn.
+- Những sự kiện găng là những sự kiện có thời gian xuất hiện sớm bằng thời gian
+xuất hiện muộn. Đường găng là đường đi qua các sự kiện găng.
+Những công việc găng là những công việc nằm trên đường găngTuần tự Công việc Ajk chỉ có thể được thực hiện
+sau khi công việc Aij hoàn thành
+Phân kỳ
+Công việc Ajk và Ajn chỉ có thể được bắt
+đầu sau khi công việc Aij hoàn tất. Và
+Công việc Ajk và Ajn có thể được tiến
+hành đồng thời
+Hội tụ
+Công việc Akm chỉ có thể được bắt đầu
+sau khi công việc Ajk và Công việc Aik
+được hoàn tất. Công việc Ajk và Công
+việc Aik có thể được bắt đầu một cách
+độc lập với nhau.
+Hỗn hợp
+Công việc Akm và Akn chỉ có thể được
+bắt đầu khi 2 công việc Aik và Ajk kết
+thúc.
+Hai công việc Aik và Ajk có thể được
+tiến hành một cách độc lập với nhau
+Song song
+Công việc Aij và Ajk là tuần tự nhưng độc
+lập với các công việc Apq và Aqr. Công
+việc Apq và Aqr là tuần tự nhưng độc lập
+với các công việc Aij và Ajk
+i Aij j Ajk k
+A
+ik
+k m
+i
+A
+km
+j Ajk
+A
+jk
+i j
+k
+A
+ij
+n
+A
+jn
+A
+ik
+k
+i j
+A
+jk
+A
+km m
+n
+A
+kn
+A
+ij
+q
+i p
+A
+pq
+A
+ik k
+r
+A
+qr
+ji VẼ SAI j
+i j
+k
+i j
+k• Công việc C có thể bắt đầu sau công việc A.
+• Công việc D có thể bắt đầu sau công việc B.
+• Công việc E có thể bắt đầu sau công việc A và B.
+Ví dụ
+1
+A C
+2
+B D• Công việc C có thể bắt đầu sau công việc A.
+• Công việc D có thể bắt đầu sau công việc B.
+• Công việc E có thể bắt đầu sau công việc A và B.
+Ví dụ
+1
+A C
+2
+B D
+E SAI• Công việc C có thể bắt đầu sau công việc A.
+• Công việc D có thể bắt đầu sau công việc B.
+• Công việc E có thể bắt đầu sau công việc A và B.
+Ví dụ
+1
+A C
+2
+B D
+E SAI• Công việc C có thể bắt đầu sau công việc A.
+• Công việc D có thể bắt đầu sau công việc B.
+• Công việc E có thể bắt đầu sau công việc A và B.
+Ví dụ
+1
+A C
+2
+B D
+3 E ĐÚNG!Không cho phép tồn tại một chu trình kín trong mạng. Không vẽ
+mũi tên ngược.
+2
+3 4
+1 5 665556
+ts1 = 0 vì 1 là sự kiện bắt đầu
+ts2 = ts1 + ta = 0 + 3 = 3
+ts3 = ts1 + tc = 0 + 6 = 6
+ts4 = max(ts1 + tb ; ts2 + dh) = max(0 + 5 ; 3 + 0) = 5
+ts5 = ts3 + tf = 6 + 7 = 13
+ts6 = max(ts2 + td ; ts4 + te ; ts5 + tg) = max(3 + 8 ; 5 + 4 ; 13 + 3) = 16
+tm6 = ts6 = 16
+tm5 = tm6 - tg = 16 - 3 = 13
+tm4 = tm6 - te = 16 - 4 = 12
+tm3 = tm5 - tf = 13 - 7 = 6
+tm2 = min (tm6 - td ; tm4 - th ) = min ( 16 - 8; 12 - 0) = 8
+tm1 = min (tm3 - tc ; tm4 - th; tm2 - ta ) = min ( 6 - 6; 8 - 5; 8 - 3) = 0
+Vậy các công việc găng là {c ; f ; g} và độ dài đường găng là 16.Chức năng tổ chức
+Là hoạt động quản trị
+nhằm thiết lập 1 hệ
+thống các vị trí cho
+mỗi cá nhân và bộ
+phận có thể phối hợp
+với nhau 1 cách tốt
+nhất để thực hiện
+mục tiêu chiến lược
+của tổ chức
+4.2 Chức năng tổ chứcCơ cấu tổ chức
+(cơ cấu chính thức)
+Cơ cấu tổ chức là tổng hợp
+các bộ phận có mối liên hệ
+và quan hệ phụ thuộc lẫn
+nhau được chuyên môn hóa,
+có những nhiệm vụ, quyền
+hạn và trách nhiệm nhất
+định, được bố trí theo những
+cấp những khâu khác nhau
+nhằm thực hiện các hoạt
+động của tổ chức và tiến
+tới những mục tiêu đã
+Xác định60
+CÁC KIỂU CƠ CẤU TỔ
+CHỨC QUẢN TRỊ DN
+CCTC QUẢN TRỊ
+TRỰC TUYẾN
+CCTC QUẢN TRỊ
+THEO CHỨC NĂNG
+CCTC QUẢN TRỊ
+TRỰC TUYẾN – CHỨC NĂNG
+CCTC QUẢN TRỊ
+MA TRẬNCƠ CẤU TỔ
+CHỨC QUẢN
+TRI TRỰC
+TUYẾN
+• Xây dựng trên nguyên lý sau:
++ Mỗi cấp chỉ có một thủ trưởng cấp trên trực tiếp
++ Quan hệ trong cctc này được thiết lập chủ yếu theo chiều dọc
++ Công việc quản trị được tiến hành theo tuyến
+• Ưu điểm:
++ Đảm bảo chế độ một thủ trưởng
++ Người thừa hành chỉ nhận mệnh lệnh từ một người lãnh đạo cấp
+trên trực tiếp
++ Chế độ trách nhiệm rõ ràng
+• Nhược điểm:
++ Người lãnh đạo phải có kiến thức toàn diện
++ Hạn chế việc sử dụng chuyên gia có trình độ
++ Dễ dẫn đến cách quản lý gia trưởng
+• Cơ cấu này phù hợp với những doanh nghiệp có qui mô nhỏ, sản
+phẩm không phức tạp và tính chất sản xuất liên tục
+6162
+CCTC QUẢN TRỊ TRỰC TUYẾN
+Tổ
+trưởng
+Quản đốc
+Phân xưởng 2
+GIÁM ĐỐC
+Quản đốc
+Phân xưởng 3
+Quản đốc
+Phân xưởng 1
+Tổ
+trưởng
+Tổ
+trưởng
+Tổ
+trưởng
+Tổ
+trưởng
+Tổ
+trưởngCƠ CẤU TỔ
+CHỨC QUẢN
+TRI THEO
+CHỨC NĂNG
+• Xây dựng trên nguyên lý sau:
++ Có sự tồn tại các đơn vị chức năng
++ Không theo tuyến
++ Các đơn vị chức năng có quyền chỉ đạo các đơn vị trực tuyến, do đó
+mỗi người cấp dưới có thể có nhiều cấp trên trực tiếp của mình
+• Ưu điểm:
++ Sử dụng các chuyên gia giỏi trong việc ra quyết định quản trị
++ Không đòi hỏi nhà quản trị phải có kiến thức toàn diện
++ Dễ đào tạo và dễ tìm nhà quản trị
+• Nhược điểm:
++ Vi phạm nguyên tắc thống nhất chỉ huy
++ Chế độ trách nhiệm không rõ ràng
++ Sự phối hợp giữa lãnh đạo và các bộ phận chức năng khó khăn
+• Kiểu cơ cấu này vi phạm nguyên tắc thống nhất chỉ huy, do vậy cơ
+cấu này chỉ tồn tại trên lý thuyết mà thôi
+6364
+Quản đốc
+Phân xưởng 1
+GIÁM ĐỐC
+Quản trị
+Chức năng A
+Quản trị
+Chức năng B
+Quản trị
+Chức năng C
+Quản đốc
+Phân xưởng 2
+Quản đốc
+Phân xưởng 3
+CCTC QUẢN TRỊ THEO CHỨC NĂNGCƠ CẤU TỔ
+CHỨC QUẢN
+TRI TRỰC
+TUYẾN –
+CHỨC NĂNG
+• Là kiểu cơ cấu hỗn hợp của hai loại cơ cấu trực tuyến và chức
+năng. Kiểu cơ cấu này có đặc điểm cơ bản là vẫn tồn tại các
+đơn vị chức năng nhưng chỉ đơn thuần về chuyên môn, không
+có quyền chỉ đạo các đơn vị trực tuyến. Những người lãnh đạo
+trực tuyến chịu trách nhiệm về kết quả hoạt động và được
+toàn quyền quyết định trong đơn vị mình phụ trách.
+• Ưu điểm:
++ Có được ưu điểm của cơ cấu trực tuyến và cơ cấu chức năng
++ Tạo điều kiện cho giám đốc trẻ
+• Nhược điểm:
++ Nhiều tranh luận vẫn xảy ra, nhà quản trị thường xuyên phải
+giải quyết
++ Hạn chế sử dụng kiến thức chuyên môn
++ Vẫn có xu hướng can thiệp của đơn vị chức năng
+• Cơ cấu này phù hợp với những doanh nghiệp có qui mô nhỏ,
+sản phẩm không phức tạp và tính chất sản xuất liên tục
+6566
+GIÁM ĐỐC
+Quản trị
+Chức năng
+A
+Quản trị
+Chức năng
+B
+Quản trị
+Chức năng
+C
+Quản trị
+Chức năng
+D
+Quản đốc
+Phân xưởng 2
+Quản đốc
+Phân xưởng 1
+Quản đốc
+Phân xưởng 3
+CCTC QUẢN TRỊ TRỰC TUYẾN - CHỨC NĂNGCƠ CẤU TỔ
+CHỨC QUẢN
+TRI MA TRẬN
+• Xây dựng trên nguyên lý sau:
++ Cơ cấu ma trận cho phép cùng lúc thực hiện nhiều dự án
++ Sản xuất nhiều loại sản phẩm khác nhau
++ Được sự giúp đỡ của người lãnh đạo đề án
++ Sau khi đề án hoàn thành, những thành viên trong đề án trở về vị
+trí, đơn vị cũ.
+• Ưu điểm:
++ Tổ chức linh động
++ Ít tốn kém, sử dụng nhân lực có hiệu quả
++ Đáp ứng được tình hình sản xuất kinh doanh nhiều biến động
++ Hình thành và giải thể dễ dàng, nhanh chóng
+• Nhược điểm:
++ Dễ xảy ra tranh chấp ảnh hưởng giữa người lãnh đạo và các bộ phận
++ Cơ cấu này đòi hỏi nhà quản trị phải có ảnh hưởng lớn
++ Phạm vi sử dụng còn hạn chế vì một trình độ nhất định
+6768
+CHỦ TỊCH
+P. chủ tịch
+Marketing
+P. chủ tịch
+Kỹ thuật
+P. chủ tịch
+Sản xuất
+P. chủ tịch
+Cung ứng
+P. chủ tịch
+Nhân sự
+Quản trị
+dự án A
+Quản trị
+dự án B
+Quản trị
+dự án C
+CCTC QUẢN TRỊ MA TRẬN69
+4.3. Chức năng lãnh đạo
+Lãnh đạo là một hệ thống tổ chức, nó
+bao gồm 5 yếu tố: người lãnh đạo,người
+bị lãnh đạo,mục đích của hệ thống, các
+nguồn lực và môi trường.
+Lãnh đạo là một quá trình chuyển biến tùy thuộc
+vào mối quan hệ và cách xử lý giữa 5 yếu tố ở bên
+trong thời gian và không gian nhất định.70
+Lãnh đạo là hoạt
+động quản trị mang
+tính phân tầng.
+Người lãnh đạo
+thông qua quyền
+lực và ảnh hưởng
+của mình để tạo ra
+một bộ máy tiến
+hành các hoạt động
+quản trị.
+Lãnh đạo gắn liền với sự phục
+tùng của người dưới quyền. Người
+lãnh đạo là người phải được cấp
+dưới tuân thủ mệnh lệnh của
+mình.
+ Kỹ năng lãnh đạo chính là
+năng lực vận dụng có hiệu
+quả các tri thức về phương
+thức điều khiển con người
+trong quá trình vận hành hệ
+thống để thực hiện các mục
+đích và mục tiêu quản trị đề
+ra.Nhu cầu:
+Nhu cầu là trạng thái
+mà con người cảm
+thấy thiếu thốn không
+thoải mái về một cái
+gì đó và mong được
+đáp ứng nó.Nhu cầu tinh thần.
+Nhu cầu vật chất.
+Nhu cầu xã hội.Động cơ
+Là mục đích chủ quan của
+hoạt động của con người
+(cộng đồng, tập thể, xã hội)
+là động lực thúc đẩy con
+người hành động nhằm
+đáp ứng các nhu cầu đặt ra.© 2003 Prentice Hall Inc. All rights reserved. 6–74
+QUÁ TRÌNH ĐỘNG VIÊN
+Nhu cầu không được thỏa mãn
+Áp lực
+Nỗ lực
+Tìm kiếm hành vi
+Thỏa mãn nhu cầu
+Giảm áp lực© 2003 Prentice Hall Inc. All rights
+reserved. 6–76
+Yếu tố động viên
+Công việc có thách thức hạn
+chế và cơ hội hạn chế để đạt
+được thành tựu và thăng tiến
+Công việc có thách thức và
+cơ hội để đạt được thành
+tựu và thăng tiến
+Không hài lòng Hài lòng
+Yếu tố duy trì
+Công việc với mức lương, lợi
+ích thấp; an toàn trong công
+việc kém, điều kiện làm việc
+không thuận lợi
+Công việc với mức lương,
+lợi ích cao; an toàn trong
+công việc, điều kiện làm
+việc thuận lợi
+Bất mãn Không còn bất mãn
+HỌC THUYẾT 2 NHÂN TỐHọc thuyết mong đợi
+• Học thuyết cho rằng động cơ là
+kết quả hoạt động mà con người
+mong đợi.
+• Học thuyết đòi hỏi nhà lãnh đạo
+phải hiểu biết những mong đợi của
+con người trong hệ thống và gắn
+những mong đợi này với những
+mục tiêu của hệ thống. Học thuyết về sự công bằngCác phương pháp lãnh đạo
+Giáo dục, vận
+động, tuyên truyền
+Hành chính Kinh tế
+8082Thông qua kiểm tra các hoạt động sẽ được điều chỉnh tốt hơn và giảm
+bớt sai sót có thể nảy sinh.
+Kiểm tra là quá trình xem xét các hoạt động nhằm mục đích làm cho
+các hoạt động đạt kết quả tốt hơn,đồng thời kiểm tra giúp phát hiện
+những sai sót,lệch lạc để có biện pháp khắc phục,đảm bảo cho các
+hoạt động thực hiện đúng hướng
+-Kiểm tra là một trong những chức năng quan trọng của nhà quản
+trị,thể hiện qua 2 mặt
+Là công cụ quan trọng để nhà quản trị phát hiện những sai sót và có
+biện pháp điều chỉnh.
+4.4 CHỨC NĂNG KIỂM TRA
+Khái
+niệmBản chất của kiểm tra
+2.1 Kiểm tra là hệ thống phản hồi về kết quả của các hoạt động
+Kết quả
+thực tế
+Đo lường
+kết quả
+thực tế
+So sánh với
+các tiêu
+chuẩn
+Kết quả
+mong muốn
+Thực hiện
+điều chỉnh
+Xây dựng
+chương
+trình điểu
+chỉnh
+Phân tích
+nguyên
+nhân sai
+lệch
+Xác định
+các sai lệch
+Vòng liên hệ ngược của kiểm tra2.2 Kiểm tra là hệ thống phản hồi dự báo
+Đầu vào
+Hệ thống
+kiểm tra
+Quá trình Đầu ra
+thực hiện
+Hệ thống kiểm tra dự báoCác hình thức kiểm tra
+Kiểm tra trước hoạt động
+Cách hình
+thức kiểm
+tra
+Kiểm duyệt ( kiểm tra
+được hoặc không )
+Kiểm tra sau hoạt
+động
+Kiểm tra kết quả của
+từng giai đoạn hoạt
+động
+ Các hình thức kiểm tra theo quá trình hoạt động
+3 Theo mức độ tổng quát của nội dung kiểm tra
+1
+• Kiểm tra toàn bộ : đánh giá việc thực hiện mục tiêu, kế hoạch của
+doanh nghiệp 1 cách cụ thể
+2
+• Kiểm tra bộ phận : thực hiện đối với từng lĩnh vực ,bộ phận ,phân
+hệ cụ thể của doanh nghiệp
+3
+• Kiểm tra cá nhân : thực hiện đối với những con người cụ thể trong
+doanh nghiệp Theo tần suất của các cuộc kiểm tra
+Kiểm tra đột suất
+Kiểm tra định kỳ
+Kiểm tra liên tục
+Theo mối quan hệ giữa chủ thể và đối tượng
+Hoạt động kiểm tra của lãnh đạo và cán bộ chuyên nghiệp đối với đối
+tượng quản trị
+Tự kiểm tra là việc phát triển những nhà quản trị và nhân viên có năng lực
+ý thức ,khả năng giám sát ,áp dụng thành thạo các kiến thức ,kỹ năng để
+hoàn thành mục tiêu ,hiệu quả cao nhất89
+Chọn ngẫu nhiên
+Chọn máy móc (hệ thống,
+nhiều giai đoạn)
+Chọn phân loại (phân tầng)
+Phương
+pháp chọn
+mẫu909192• Cỡ mẫu cho việc ước tính tỷ lệ trong quần thể
+• Với α = 0,1 ; Z = 1,645
+• Với α = 0,05; Z = 1,96
+• Với α = 0,01; Z= 2,58
+93• Quần thể hữu hạn
+• P là kích thước của dân số đích
+• N
+hc là cỡ mẫu sau khi đã hiệu chỉnh
+9495
+Cỡ mẫu trong nghiên cứu đối với giá trị trung bình
+• n: là cỡ mẫu nghiên cứu cần có
+• σ: Độ lệch chuẩn quần thể• Muốn ước lượng tỷ lệ sinh viên trường Đại học Giao thông sử dụng xe bus. Dựa
+vào tài liệu nghiên cứu trường Đại học trước đây, ta biết tỷ lệ này là 45%. Sử dụng
+độ chính xác là 99%, sai số tuyệt đối 5%.
+• Giả sử số sinh viên hiện có của trường là 16500 sinh viên. Trong đó:
+• Sinh viên K56: 600 sv
+• Sinh viên K57: 3500 sv
+• Sinh viên K58: 3800 sv
+• Sinh viên K59: 4200 sv
+• Sinh viên K60: 4400 sv
+• Hãy tính toán số sinh viên cần thiết để điều tra
+• Áp dụng phương pháp lấy mẫu hệ thống và phân tầng, hãy trình bày cách lấy mẫu
+và điều tra các sinh viên của trường Giao Thông
+96979899100
+4 Quy trình kiểm tra cơ bản101
+- Số lượng
+giờ công
+– Số phế phẩm
+– Chi phí
+– Doanh thu
+– Sự hài lòng
+của khách
+hàng
+• Tiêu chuẩn là thứ tự và phương pháp thực hiện
+– Định lượng
+– Định tính
+• Cơ sở xây dựng:
+– Mục tiêu, Nguyên tắc quản lý
+– Bản mô tả công việc
+– Bản tiêu chuẩn công việc
+• Yêu cầu:
+– Rõ ràng
+– Dễ sử dụng102
+Yêu cầu:
+– Đúng tiêu chuẩn, đúng đối
+tượng
+– Khách quan
+– Chỉ ra được nguyên nhân hiện
+trạng
+• Kế hoạch không phù hợp
+• Môi trường bên ngoài thay đổi
+• Đối tượng quản lý (phân công
+chưa phù hợp)• Các loại biểu đồ kiểm soát: biểu đồ kiểm soát giá trị trung bình, biểu đồ kiểm
+soát độ phân tán R, biểu đồ kiểm soát độ lệch tiêu chuẩn s, biểu đồ tỷ lệ %
+sản phẩm khuyết tật p, biểu đồ khuyết tật c, biểu đồ số khuyết tật trên một
+sản phẩm u.
+103104105106
+Bảng tra các hằng số biểu đồ
+n A2 D3 D4 d2
+2 1.880 0 3.267 1.128
+3 1.023 0 2.575 1.693
+4 0.729 0 2.282 2.059
+5 0.577 0 2.115 2.326
+6 0.483 0 2.004 2.534
+7 0.419 0.076 1.924 2.704
+8 0.373 0.136 1.864 2.847
+9 0.337 0.184 1.816 2.970
+10 0.308 0.223 1.777 3.078
+11 0.285 0.256 1.744 3.137• Bước 1: Lựa chọn đặc tính để áp dụng biểu đồ kiểm soát
+• Bước 2: Lựa chọn loại biểu đồ kiểm soát thích hợp
+• Bước 3: Quyết định cỡ mẫu và tần số lấy mẫu
+• Bước 4: Thu thập và ghi chép dữ liệu trên ít nhất là 20 mẫu hoặc sử dụng các dữ liệu lƣu trữ trƣớc đây
+• Bước 5: Tính các giá trị thống kê đặc trưng cho mỗi mẫu
+• Bước 6: Tính giá trị đường tâm, các đường giới hạn kiểm tra dựa trên các giá trị thống kê tính từ các mẫu
+• Bước 7: Xây dựng biểu đồ và đánh dấu trên biểu đồ các giá trị thống kê mẫu
+• Bước 8: Kiểm tra trên biểu đồ đối với các điểm ở ngoài giới hạn kiểm soát và đối với kiểu dáng chỉ ra sự hiện
+diện của các nguyên nhân có thể nêu tên (cụ thể, đặc biệt) Bước 9: Quyết định về tương lai - Nếu không có số
+liệu nào nằm ngoài giới hạn kiểm soát thì biểu đồ với đƣờng trung tâm và các đƣường kiểm soát đã xây dựng ở
+trên sẽ trở thành chuẩn để kiểm soát quá trình trong tương lai
+107Cách đọc đồ thị Phương pháp xem Hướng xử lý
+Vượt ngoài giá trị quản lý Giá trị thực tế vượt ra khỏi giới
+hạn quản lý
+Đây là trường hợp bất thường,
+vì vậy cần phải điều tra nguyên
+nhân và đưa ra đối sách ngay
+tại thời điểm này
+Tăng liên tục 7 điểm
+Trong trường hợp này, các giá
+trị thực tế vẫn nằm trong giá trị
+quản lý, tuy nhiên 7 điểm trên
+đồ thị tăng liên tục.
+Điều này thể hiện sự sai lệch và
+giá trị trung bình trong công
+đoạn đang có sự thay đổi. Cần
+thiết phải thực hiện điều tra
+nguyên nhân của sự thay đổi
+này.
+Tiệm cận với giá trị giới hạn
+Giá trị dữ liệu thực tế vẫn nằm
+trong giá trị giới hạn. Tuy nhiên,
+2 điểm trong 3 điểm dữ liệu liên
+tục tiệm cận với giá trị quản lý
+(Vị trí 2/3 tính từ đường giá trị
+trung bình)
+Sự sai lệch trong công đoạn là
+khá lớn. Cần phải chú ý đến
+công đoạn này.
+Các điểm nằm cùng một hướng
+Các dữ liệu đo nằm cùng một
+hướng cận trên hoặc cùng một
+hướng cận dưới. Hoặc xuất
+hiện theo chu kỳ lên xuống nhất
+định.
+Có một “thói quen” nào đó
+trong công đoạn mà bạn cần
+thiết phải điều tra nguyên nhân
+của hiện tượng này.
+Trạng thái ổn định
+Trạng thái được gọi là ổn định
+là trạng thái mà 25 điểm dữ liệu
+liên tục không rơi vào 4 trường
+hợp ở trên
+Trạng thái công đoạn đang rất
+ổn định. Không cần thiết có
+hành động xử lý nào khác.109• Phương pháp so sánh các kết quả trung bình
+• Đánh giá sự khác nhau giữa các kết quả trung bình giữa 2 tổng thể độc lập
+• Phương pháp kiểm định t chỉ thích hợp nếu số liệu đáp ứng những điều kiện hay giả định
+sau đây:
+• + Hai nhóm so sánh phải hoàn toàn độc lập nhau;
+• + Biến so sánh phải tuân theo luật phân phối chuẩn (Gaussian distribution);
+• + Phương sai của hai nhóm bằng nhau, hay gần bằng nhau; và
+• + Các đối tượng phải được chọn một cách ngẫu nhiên (random sample).
+110• Cho hai quần thể độc lập 1 và 2, với chỉ số trung bình và μ1, μ2, và phương sai σ2
+• Chúng ta muốn đánh giá độ khác biệt giữa hai quần thể, lấy mẫu từ 2 tổng thể, có số liệu
+mẫu
+111
+t = d  sqrt(s1^2n1 + s2^2n2)Bậc tự do d(f) Xác suất 95% tỉ số t sẽ dao động
+trong khoảng
+Xác suất 99% tỉ số t sẽ dao động
+trong khoảng
+5 -2.57 đến 2.57 -4.03 đến 4.03
+10 -2.23 đến 2.23 -3.17 đến 3.17
+14 -2.14 đến 2.14 -2.98 đến 2.98
+16 -2.12 đến 2.12 -2.92 đến 2.92
+18 -2.10 đến 2.10 -2.88 đến 2.88
+20 -2.08 đến 2.08 -2.84 đến 2.84
+24 -2.06 đến 2.06 -2.80 đến 2.80
+30 -2.04 đến 2.04 -2.75 đến 2.75
+34 -2.03 đến 2.03 -2.73 đến 2.73
+40 -2.02 đến 2.02 -2.70 đến 2.70
+50 -2.01 đến 2.01 -2.68 đến 2.68
+60 -2.00 đến 2.00 -2.66 đến 2.66
+70 -2.00 đến 2.00 -2.65 đến 2.65
+80 -2.00 đến 2.00 -2.64 đến 2.64
+90 -1.99 đến 1.99 -2.64 đến 2.64
+100 -1.98 đến 1.98 -2.62 đến 2.62
+500 -1.96 đến 1.96 -2.58 đến 2.58
+1000 -1.96 đến 1.96 -2.58 đến 2.58 112113
+Với ưu điểm:
+– Khuyến khích, khen thưởng
+– Tạo điều kiện để phát huy và nhân rộng
+• Với hạn chế:
+– Tìm hiểu nguyên nhân dẫn tới hạn chế
+– Tác động vào nguyên nhân
+• Cảnh cáo, điều chuyển, sa thải
+• Nếu do khả năng kém thì phải đào tạo lại
+• Nếu thiếu động cơ thì phải tăng cường động cơ
+• …
+ Điều chỉnh nhằm đưa các hoạt động trở lại như kế hoạch
+• Đây là giai đoạn mà chức năng kiểm tra gặp lại các chức năng
+khác.
+Giải pháp
